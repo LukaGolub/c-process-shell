@@ -74,6 +74,4 @@ The shell prints a prompt (`[roditelj] unesi naredbu: ` — "enter command:") an
 - `kill_proces` refuses to signal the process currently holding the foreground/terminal to avoid disrupting the shell's own I/O handoff.
 - This is an educational/demo shell (built for an operating-systems course), not a production-ready replacement for `bash`/`zsh` — it has minimal input validation and no piping, redirection, or job-control commands like `fg`/`bg`.
 
-## License
 
-Feel free to use, modify, and distribute this project. Consider adding an explicit license file (e.g. MIT) if you plan to share it publicly.
